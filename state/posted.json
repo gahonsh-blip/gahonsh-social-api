@@ -90,5 +90,45 @@
         "error": "DEVTO_API_KEY missing"
       }
     }
+  },
+  "2026-12-04": {
+    "ok": [
+      "youtube"
+    ],
+    "results": {
+      "facebook": {
+        "ok": false,
+        "error": "Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons."
+      },
+      "instagram": {
+        "ok": false,
+        "error": "{'error': {'message': 'Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.', 'code': 190, 'type': 'OAuthException', 'error_subcode': 460, 'f"
+      },
+      "youtube": {
+        "ok": true,
+        "link": "https://gahonsh-blip.github.io/social/daily.json",
+        "note": "queued for the owner's Apps Script upload"
+      },
+      "telegram": {
+        "ok": false,
+        "skipped": true,
+        "error": "TELEGRAM_BOT_TOKEN / TELEGRAM_CHAT_ID missing"
+      },
+      "bluesky": {
+        "ok": false,
+        "skipped": true,
+        "error": "BLUESKY_HANDLE / BLUESKY_APP_PASSWORD missing or not accepted"
+      },
+      "mastodon": {
+        "ok": false,
+        "skipped": true,
+        "error": "MASTODON_TOKEN missing"
+      },
+      "devto": {
+        "ok": false,
+        "skipped": true,
+        "error": "DEVTO_API_KEY missing"
+      }
+    }
   }
 }
